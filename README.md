@@ -132,7 +132,7 @@ anomaliaspython/
 └── output.JPG           # Imagem com o resultado da execução
 ```
 
-## 10. Licença
+## 10. Licença 
 
 Este projeto está licenciado sob a GPL-3.0. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
